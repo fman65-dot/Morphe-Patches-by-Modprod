@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.5.0",
+  "version": "1.0.0",
   "patches": [
     {
       "name": "Change app name",
@@ -99,6 +99,52 @@
           "required": false,
           "type": "kotlin.Boolean",
           "default": true,
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Custom Font",
+      "description": "Uses your own Regular (400) and Bold (700) TTF files.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "io.gh.reisxd.tizentube.cobalt",
+          "name": "TizenTube",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#FF0000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.0.3",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "regularFontFile",
+          "title": "Regular font file",
+          "description": "Absolute path to the regular TTF on the patching device.",
+          "required": true,
+          "type": "kotlin.String",
+          "default": "/storage/emulated/0/Download/Roboto-Regular.ttf",
+          "values": null
+        },
+        {
+          "key": "boldFontFile",
+          "title": "Bold font file",
+          "description": "Absolute path to the bold TTF on the patching device.",
+          "required": true,
+          "type": "kotlin.String",
+          "default": "/storage/emulated/0/Download/Roboto-Bold.ttf",
           "values": null
         }
       ]
